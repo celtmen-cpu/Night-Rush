@@ -2,3 +2,9 @@ User-agent: *
 Allow: /
 
 Sitemap: https://celtmen-cpu.github.io/Night-Rush/sitemap.xml
+
+User-agent: ibou-search
+Allow: /
+
+User-agent: ibou-discovery
+Allow: /
