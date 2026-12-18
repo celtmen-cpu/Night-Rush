@@ -1,35 +1,35 @@
 # Night Runner
 
-La version web : https://celtmen.itch.io/ninja-runner
+Web version: https://celtmen.itch.io/ninja-runner
 
-Attention, la connexion et l’inscription ne fonctionnent pas sur Safari.
+Note: sign-in and sign-up do not work on Safari.
 
-## Comment installer le jeu
+## How to install the game
 
 ### Windows
 
-Téléchargez le jeu depuis le site https://celtmen-cpu.github.io/Night-Rush/, puis ouvrez-le.
+Download the game from https://celtmen-cpu.github.io/Night-Rush/ and open it.
 
 ### Mac
 
-Téléchargez le jeu depuis le site https://celtmen-cpu.github.io/Night-Rush/, puis ouvrez le fichier .dmg et glissez l’application dans le dossier Applications de votre Mac.
+Download the game from https://celtmen-cpu.github.io/Night-Rush/, open the .dmg file and drag the application into your Mac's Applications folder.
 
 ### Android
 
-Téléchargez le jeu depuis le site https://celtmen-cpu.github.io/Night-Rush/, puis ouvrez le fichier .apk. Après cela, vous serez peut-être averti que ce jeu ne provient pas d’un développeur reconnu. Si c’est le cas, appuyez sur Plus d’informations, puis sur Installer quand même.
+Download the game from https://celtmen-cpu.github.io/Night-Rush/ and open the .apk file. You may then be warned that this game does not come from a recognized developer. If so, tap More information, then Install anyway.
 
 ### iPhone
 
-Téléchargez AltStore depuis https://altstore.io/download, puis ouvrez l’application. Après cela, déplacez-vous jusqu’à l’onglet Sources en bas de l’écran, puis recherchez AltStore et appuyez sur View All Apps. Trouvez AltStore Classic et téléchargez-la.
+Download AltStore from https://altstore.io/download and open the app. Then go to the Sources tab at the bottom of the screen, search for AltStore and tap View All Apps. Find AltStore Classic and download it.
 
-Ensuite, ouvrez l’application et allez dans Sources. Appuyez sur + et ajoutez cette URL :
+Then open the app and go to Sources. Tap + and add this URL:
 
 https://celtmen-cpu.github.io/Night-Rush/source.json
 
-Appuyez ensuite sur Ajouter cette source.
+Then tap Add this source.
 
-Enfin, installez Night Rush. Il vous sera demandé un identifiant Apple et un mot de passe. Remplissez-les avec ceux d’un compte développeur Apple gratuit.
+Finally, install Night Rush. You will be asked for an Apple ID and password. Use those of a free Apple developer account.
 
-Lorsqu’il vous sera demandé de passer votre iPhone en mode développeur, faites-le, puis accordez votre confiance à votre identifiant Apple.
+When asked to put your iPhone into developer mode, do it, then trust your Apple ID.
 
-Attention : tous les 7 jours au maximum, il faudra rafraîchir les applications.
+Note: apps must be refreshed every 7 days at most.

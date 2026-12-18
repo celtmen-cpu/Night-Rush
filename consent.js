@@ -1,9 +1,9 @@
 /**
- * Gestion du consentement cookies / traceurs — RGPD (art. 82 loi Informatique et Libertés)
+ * Cookie / tracker consent management
  *
- * Aucun traceur (Google Analytics, Umami) n'est chargé avant l'obtention
- * du consentement explicite du visiteur. Le choix est mémorisé dans le
- * localStorage et réutilisé sur l'ensemble des pages du site.
+ * No tracker (Google Analytics, Umami) is loaded before the visitor gives
+ * explicit consent. The choice is saved in localStorage and reused on every
+ * page of the site.
  */
 (function () {
   'use strict';
@@ -13,7 +13,7 @@
   var gtagId = config.gtagId || null;
   var umamiId = config.umamiId || null;
 
-  /* --- Chargement différé de Google Analytics --- */
+  /* --- Deferred loading of Google Analytics --- */
   function loadGoogleAnalytics() {
     if (!gtagId) return;
     window.dataLayer = window.dataLayer || [];
@@ -27,7 +27,7 @@
     document.head.appendChild(s);
   }
 
-  /* --- Chargement d'Umami (mesure d'audience sans cookie) --- */
+  /* --- Loading of Umami (cookie-free audience measurement) --- */
   function loadUmami() {
     if (!umamiId) return;
     var s = document.createElement('script');
@@ -42,43 +42,43 @@
     loadUmami();
   }
 
-  /* --- Bannière de consentement --- */
+  /* --- Consent banner --- */
   function showBanner() {
     var banner = document.createElement('div');
     banner.id = 'cookie-banner';
     banner.setAttribute('role', 'dialog');
     banner.setAttribute('aria-live', 'polite');
-    banner.setAttribute('aria-label', 'Gestion des cookies');
+    banner.setAttribute('aria-label', 'Cookie management');
     banner.innerHTML =
       '<div class="cookie-banner-content">' +
-        '<p><strong>🍪 Respect de votre vie privée</strong><br>' +
-        "Nous utilisons des cookies et traceurs de mesure d'audience (Google Analytics, Umami) pour comprendre " +
-        "l'utilisation du site. Ils ne sont activés qu'avec votre accord." +
+        '<p><strong>🍪 Respecting your privacy</strong><br>' +
+        'We use cookies and audience measurement trackers (Google Analytics, Umami) to understand ' +
+        'how the site is used. They are enabled only with your consent.' +
         '</p>' +
         '<div class="cookie-banner-actions">' +
-          '<button type="button" id="consent-accept">Accepter</button>' +
-          '<button type="button" id="consent-refuse">Refuser</button>' +
+          '<button type="button" id="consent-accept">Accept</button>' +
+          '<button type="button" id="consent-refuse">Decline</button>' +
         '</div>' +
-        '<a href="politique-cookies.html" rel="noopener noreferrer">En savoir plus</a>' +
+        '<a href="cookie-policy.html" rel="noopener noreferrer">Learn more</a>' +
       '</div>';
 
     document.body.appendChild(banner);
 
     document.getElementById('consent-accept').addEventListener('click', function () {
-      try { localStorage.setItem(STORAGE_KEY, 'accepted'); } catch (e) { /* stockage indisponible */ }
+      try { localStorage.setItem(STORAGE_KEY, 'accepted'); } catch (e) { /* storage unavailable */ }
       banner.remove();
       loadTrackers();
     });
 
     document.getElementById('consent-refuse').addEventListener('click', function () {
-      try { localStorage.setItem(STORAGE_KEY, 'refused'); } catch (e) { /* stockage indisponible */ }
+      try { localStorage.setItem(STORAGE_KEY, 'refused'); } catch (e) { /* storage unavailable */ }
       banner.remove();
     });
   }
 
-  /* --- Logique principale --- */
+  /* --- Main logic --- */
   var saved = null;
-  try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) { /* stockage indisponible */ }
+  try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) { /* storage unavailable */ }
 
   if (saved === 'accepted') {
     loadTrackers();
