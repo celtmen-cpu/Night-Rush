@@ -106,7 +106,7 @@
     {
       "title": "Change of source.",
       "identifier": "app_update",
-      "caption": "Il n'y aura plus de mises a jour sur cette source vous devez ajouter celle ci https://celtmen-cpu.github.io/CeltmenApps/source.json, j'ai pris cette decision pour centraliser mes applications.",
+      "caption": "Updates are no longer available on this source. Please add this one instead: https://celtmen-cpu.github.io/CeltmenApps/source.json. I made this decision to centralize my applications.",
       "date": "2026-06-11T20:10:00+02:00",
       "tintColor": "#3660A2",
       "imageURL": "https://img.magnific.com/vecteurs-libre/symbole-point-exclamation-rouge-icone-signe-attention-avertissement-probleme-danger-alerte_40876-3505.jpg?semt=ais_hybrid&w=740&q=80",
